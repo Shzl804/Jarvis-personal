@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS",
+  "description": "Autonomous holographic personal AI assistant with English and Urdu voice interaction, persistent semantic memory, multi-provider LLM routing, and modular tool execution.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
